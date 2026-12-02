@@ -1,0 +1,11 @@
+Types of file operations
+Operation	Purpose
+Read (r)	Read existing file contents
+Write (w)	Create or overwrite a file
+Append (a)	Add data at the end
+Create (x)	Create a new file, error if it exists
+Read + Write (r+)	Read and write without truncating
+Write + Read (w+)	Read and write, but truncate existing file
+Append + Read (a+)	Read and append
+
+
