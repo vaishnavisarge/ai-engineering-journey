@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Amit",
+        "marks": 45
+    },
+    {
+        "id": 3,
+        "name": "Rahul",
+        "marks": 76
+    },
+    {
+        "id": 4,
+        "name": "Sneha",
+        "marks": 88
+    }
+]
