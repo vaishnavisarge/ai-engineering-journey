@@ -1,0 +1,44 @@
+[
+    {
+        "id": 101,
+        "title": "Advanced Python",
+        "filename": "Python.pdf",
+        "category": "AI-ML",
+        "description": "AI Journey - ML, DL, LLM"
+    },
+    {
+        "id": 102,
+        "title": "Frontend Development",
+        "filename": "React.pdf",
+        "category": "Development",
+        "description": "React, JavaScript, Tailwind CSS"
+    },
+    {
+        "id": 104,
+        "title": "Advanced Python",
+        "filename": "ML.pdf",
+        "category": "AI-ML",
+        "description": "Machine Learning fundamentals"
+    },
+    {
+        "id": 104,
+        "title": "Machine Learning",
+        "filename": "ML.pdf",
+        "category": "AI",
+        "description": "Machine Learning fundamentals"
+    },
+    {
+        "id": 104,
+        "title": "Machine Learning",
+        "filename": "ML.pdf",
+        "category": "AI",
+        "description": "Machine Learning fundamentals"
+    },
+    {
+        "id": 105,
+        "title": "What_is_AI_Teaching_Demo",
+        "filename": "What_is_AI_Teaching_Demo.pptx",
+        "category": "Uncategorized",
+        "description": "Uploaded document"
+    }
+]
